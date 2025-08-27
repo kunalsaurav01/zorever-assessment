@@ -1,0 +1,7 @@
+pandas
+requests
+python-dotenv
+openai   # or relevant free-tier LLM SDK/API
+streamlit  # Optional: for web UI demo
+
+google-generativeai
